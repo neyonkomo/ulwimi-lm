@@ -1,0 +1,1 @@
+Day 1: set up the repo, started Zero to Hero lecture 1
