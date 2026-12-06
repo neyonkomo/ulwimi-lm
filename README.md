@@ -125,7 +125,7 @@ ulwimi-lm/
 
 ### Setup
 ```bash
-git clone https://github.com/<your-username>/ulwimi-lm.git
+git clone https://github.com/neyonkomo/ulwimi-lm.git
 cd ulwimi-lm
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
